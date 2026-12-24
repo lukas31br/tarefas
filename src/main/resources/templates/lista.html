@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <ul>
+        <li th:each="t : ${tarefas}" th:text="&{t.titulo}"></li>
+    </ul>
+    <form method="post" th:action="@{/tarefas}">
+        <input name="titulo" placeholder="Nova tarefa">
+        <button>Adicionar</button>
+    </form>
+</body>
+</html>
