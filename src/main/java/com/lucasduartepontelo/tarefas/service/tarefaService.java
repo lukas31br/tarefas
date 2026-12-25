@@ -10,7 +10,7 @@ public class TarefaService {
 
     public List<Tarefa> listar() { return repository.findAll(); }
 
-    public Tarefa salvar(tarefa t) { return repository.save(t); }
+    public Tarefa salvar(Tarefa t) { return repository.save(t); }
 
-    public void excluir(Long id) { repository.delteById(id); }
+    public void excluir(Long id) { repository.deleteById(id); }
 }

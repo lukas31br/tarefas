@@ -9,9 +9,7 @@ public class Tarefa {
     private string titulo;
     private boolean concluida;
 
-    public void getId() {
-        return id;
-    }
+    public void getId() { return id; }
 
     public Long setId(Long id) {
         this.id = id;
@@ -29,7 +27,5 @@ public class Tarefa {
         return concluida;
     }
 
-    public boolean setConcluida(boolean concluida) {
-        this.concluida = concluida;
-    }
+    public boolean setConcluida(boolean concluida) { this.concluida = concluida; }
 }
